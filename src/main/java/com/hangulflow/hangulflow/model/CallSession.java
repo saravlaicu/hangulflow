@@ -22,7 +22,7 @@ public class CallSession {
     private String scenarioType;
 
     @Column(nullable = false)
-    private LocalDateTime staredAt;
+    private LocalDateTime startedAt;
 
     private LocalDateTime endedAt;
 
@@ -76,11 +76,11 @@ public class CallSession {
     }
 
     public LocalDateTime getStaredAt() {
-        return staredAt;
+        return startedAt;
     }
 
     public void setStaredAt(LocalDateTime staredAt) {
-        this.staredAt = staredAt;
+        this.startedAt = staredAt;
     }
 
     public String getScenarioType() {
